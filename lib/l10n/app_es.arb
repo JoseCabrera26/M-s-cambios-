@@ -1,0 +1,72 @@
+{
+  "@@locale": "es",
+  "@@author": "Oscar Tech",
+  
+  "appName": "Mas Cambios",
+  "appSubtitle": "Venezuela",
+  
+  "calculator": "Calculadora",
+  "rates": "Tasas",
+  "settings": "Configuración",
+  "more": "Más",
+  
+  "updatedAgo": "Actualizado {time}",
+  "@updatedAgo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "ago": "hace",
+  "seconds": "s",
+  "minutes": "min",
+  "hours": "horas",
+  "days": "días",
+  "never": "Nunca",
+  
+  "refreshRates": "Actualizar tasas",
+  "loading": "Cargando...",
+  "loadingCurrencies": "Cargando monedas...",
+  "errorLoadingRates": "Error al cargar tasas",
+  "unknownError": "Error desconocido",
+  "retry": "Reintentar",
+  
+  "exchangeRates": "Tasas de Cambio",
+  "currencyBs": "Bs.",
+  
+  "usdName": "Dólar E.U.A.",
+  "eurName": "Euro",
+  "cnyName": "Yuan Chino",
+  "copName": "Peso Colombiano",
+  "arsName": "Peso Argentino",
+  "penName": "Sol Peruano",
+  "clpName": "Peso Chileno",
+  "usdtName": "Tether (USDT)",
+  "vesName": "Bolívar",
+  
+  "general": "General",
+  "autoUpdate": "Auto-actualización",
+  "autoUpdateDesc": "Mantén las tasas de cambio actualizadas",
+  "dataSaver": "Modo ahorro de datos",
+  "dataSaverDesc": "Reducir el uso de datos al actualizar tasas",
+  "darkMode": "Modo oscuro",
+  "darkModeDesc": "Cambiar tema de la aplicación",
+  "language": "Idioma",
+  "languageDesc": "Cambiar idioma de la aplicación",
+  
+  "information": "Información",
+  "appVersion": "Versión de la app",
+  "dataSource": "Fuente de datos",
+  "dataSourceValue": "Banco Central de Venezuela",
+  
+  "legal": "Legal",
+  "privacyPolicy": "Política de privacidad",
+  
+  "spanish": "Español",
+  "chinese": "中文 (Mandarín)",
+  
+  "selectLanguage": "Seleccionar idioma",
+  "cancel": "Cancelar"
+}

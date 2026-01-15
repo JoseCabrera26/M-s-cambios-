@@ -1,0 +1,72 @@
+{
+  "@@locale": "zh",
+  "@@author": "Oscar Tech",
+  
+  "appName": "汇率换算",
+  "appSubtitle": "委内瑞拉",
+  
+  "calculator": "计算器",
+  "rates": "汇率",
+  "settings": "设置",
+  "more": "更多",
+  
+  "updatedAgo": "更新于 {time}",
+  "@updatedAgo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "ago": "",
+  "seconds": "秒前",
+  "minutes": "分钟前",
+  "hours": "小时前",
+  "days": "天前",
+  "never": "从未",
+  
+  "refreshRates": "刷新汇率",
+  "loading": "加载中...",
+  "loadingCurrencies": "加载货币中...",
+  "errorLoadingRates": "加载汇率失败",
+  "unknownError": "未知错误",
+  "retry": "重试",
+  
+  "exchangeRates": "汇率",
+  "currencyBs": "玻利瓦尔",
+  
+  "usdName": "美元",
+  "eurName": "欧元",
+  "cnyName": "人民币",
+  "copName": "哥伦比亚比索",
+  "arsName": "阿根廷比索",
+  "penName": "秘鲁索尔",
+  "clpName": "智利比索",
+  "usdtName": "泰达币 (USDT)",
+  "vesName": "玻利瓦尔",
+  
+  "general": "通用",
+  "autoUpdate": "自动更新",
+  "autoUpdateDesc": "保持汇率自动更新",
+  "dataSaver": "省流量模式",
+  "dataSaverDesc": "更新汇率时减少数据使用",
+  "darkMode": "深色模式",
+  "darkModeDesc": "切换应用主题",
+  "language": "语言",
+  "languageDesc": "更改应用语言",
+  
+  "information": "信息",
+  "appVersion": "应用版本",
+  "dataSource": "数据来源",
+  "dataSourceValue": "委内瑞拉中央银行",
+  
+  "legal": "法律",
+  "privacyPolicy": "隐私政策",
+  
+  "spanish": "Español (西班牙语)",
+  "chinese": "中文",
+  
+  "selectLanguage": "选择语言",
+  "cancel": "取消"
+}
